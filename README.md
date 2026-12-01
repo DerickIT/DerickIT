@@ -56,11 +56,12 @@
 <!--START_SECTION:waka-->
 
 ```markdown
-From: 21 November 2026 - To: 28 November 2026
+From: 23 November 2026 - To: 30 November 2026
 
-Total Time: 0 secs
+Total Time: 19 hrs 11 mins
 
-No activity tracked
+Go             10 hrs 2 mins         ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   52.33 %
+Other          2 hrs 58 mins         ⣿⣿⣿⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   15.53 %
 ```
 
 <!--END_SECTION:waka-->
