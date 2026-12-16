@@ -56,11 +56,12 @@
 <!--START_SECTION:waka-->
 
 ```markdown
-From: 06 December 2026 - To: 13 December 2026
+From: 08 December 2026 - To: 15 December 2026
 
-Total Time: 12 hrs 16 mins
+Total Time: 33 hrs 28 mins
 
-Other                      5 hrs 33 mins         ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   45.27 %
+Go                         11 hrs 40 mins        ⣿⣿⣿⣿⣿⣿⣿⣿⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   34.86 %
+Other                      8 hrs 23 mins         ⣿⣿⣿⣿⣿⣿⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   25.06 %
 ```
 
 <!--END_SECTION:waka-->
